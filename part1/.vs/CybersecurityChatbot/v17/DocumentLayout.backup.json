@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\CybersecurityChatbot.csproj|c:\\users\\student\\onedrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-tshepiso81\\part1\\part1\\cybersecuritychatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\CybersecurityChatbot.csproj|solutionrelative:part1\\cybersecuritychatbot.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|c:\\users\\student\\onedrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-tshepiso81\\part1\\part1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|solutionrelative:part1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|c:\\users\\student\\onedrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-tshepiso81\\part1\\part1\\responsehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|solutionrelative:part1\\responsehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|c:\\users\\student\\onedrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-tshepiso81\\part1\\part1\\chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|solutionrelative:part1\\chatbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|c:\\users\\student\\onedrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-tshepiso81\\part1\\part1\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEC5EC22-5948-48DC-AA99-EAEFF4852761}|part1\\part1.csproj|solutionrelative:part1\\uimanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CybersecurityChatbot.csproj",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\CybersecurityChatbot.csproj",
+              "RelativeDocumentMoniker": "part1\\CybersecurityChatbot.csproj",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\CybersecurityChatbot.csproj",
+              "RelativeToolTip": "part1\\CybersecurityChatbot.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-09-08T09:23:59.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResponseHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\ResponseHandler.cs",
+              "RelativeDocumentMoniker": "part1\\ResponseHandler.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\ResponseHandler.cs",
+              "RelativeToolTip": "part1\\ResponseHandler.cs",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAcwJwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T08:46:12.266Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UIManager.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\UIManager.cs",
+              "RelativeDocumentMoniker": "part1\\UIManager.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\UIManager.cs",
+              "RelativeToolTip": "part1\\UIManager.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAowJsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T08:37:41.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Chatbot.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\Chatbot.cs",
+              "RelativeDocumentMoniker": "part1\\Chatbot.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\Chatbot.cs",
+              "RelativeToolTip": "part1\\Chatbot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-08T08:36:44.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\Program.cs",
+              "RelativeDocumentMoniker": "part1\\Program.cs",
+              "ToolTip": "C:\\Users\\Student\\OneDrive\\ri-pta-prog6221-midyear-gr6-part1-part2-part3-Tshepiso81\\part1\\part1\\Program.cs",
+              "RelativeToolTip": "part1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-03T08:42:13.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
